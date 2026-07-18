@@ -1,15 +1,15 @@
-# 🎮 Aternos Status Bot
+#  Aternos Status Bot
 
 Bot Discord yang menampilkan status server Minecraft Aternos di sidebar Discord secara real-time.
 
-## ✨ Fitur
+##  Fitur
 
 - 🟢 Menampilkan status **Online/Offline** di sidebar Discord
 - 👥 Menampilkan jumlah **player online** (contoh: `🟢 Online | 3/20 Players`)
 - 🔄 Auto-update setiap 60 detik (bisa diatur)
 - 🔴 Status bot berubah **merah (DND)** saat server offline
 
-## 📁 Struktur Project
+##  Struktur Project
 
 ```
 bot dc/
@@ -26,7 +26,7 @@ bot dc/
 └── package.json
 ```
 
-## 🚀 Setup
+##  Setup
 
 ### 1. Buat Bot Discord
 
@@ -69,7 +69,7 @@ Untuk development (auto-restart saat file berubah):
 npm run dev
 ```
 
-## 📌 Catatan Penting
+##  Catatan Penting
 
 - **Server Aternos harus dalam keadaan hidup** agar terdeteksi online. Jika server belum di-start dari panel Aternos, bot akan menampilkan status offline.
 - **Interval minimum** yang disarankan adalah 30 detik untuk menghindari rate limiting.
